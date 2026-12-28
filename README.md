@@ -21,11 +21,11 @@
 </p>
 
 <p align="center">
-  <a href="https://phoxy-web.vercel.app/"><img src=".github/assets/buttons/phoxy-web.png" alt="Phoxy Web" width="88" height="31"></a>
-  <img src=".github/assets/buttons/estrogen-based.png" alt="100% Estrogen-Based" width="88" height="31">
-  <img src=".github/assets/buttons/cult-of-rust.png" alt="Cult of Rust" width="88" height="31">
-  <img src=".github/assets/buttons/endangered-spycrab.png" alt="Endangered Spycrab" width="88" height="31">
-  <img src=".github/assets/buttons/srimp-special.png" alt="$6 Srimp Special" width="88" height="31">
-  <img src=".github/assets/buttons/half-life-source.png" alt="HλLF-LIFE: SOURCE" width="88" height="31">
-  <img src=".github/assets/buttons/eat-the-deer.png" alt="Eat the Deer" width="88" height="31">
+  <a href="https://phoxy-web.vercel.app/"><img src=".github/assets/buttons/phoxy-web.png" alt="Phoxy Web" width="176" height="62"></a>
+  <img src=".github/assets/buttons/estrogen-based.png" alt="100% Estrogen-Based" width="176" height="62">
+  <img src=".github/assets/buttons/cult-of-rust.png" alt="Cult of Rust" width="176" height="62">
+  <img src=".github/assets/buttons/endangered-spycrab.png" alt="Endangered Spycrab" width="176" height="62"><br>
+  <img src=".github/assets/buttons/srimp-special.png" alt="$6 Srimp Special" width="176" height="62">
+  <img src=".github/assets/buttons/half-life-source.png" alt="HλLF-LIFE: SOURCE" width="176" height="62">
+  <img src=".github/assets/buttons/eat-the-deer.png" alt="Eat the Deer" width="176" height="62">
 </p>
