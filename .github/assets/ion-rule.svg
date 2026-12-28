@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="18" viewBox="0 0 320 18">
+  <title>Ion decorative rule</title>
+  <defs>
+    <linearGradient id="ion">
+      <stop stop-color="#E2FF9B"/>
+      <stop offset=".33" stop-color="#A0ED43"/>
+      <stop offset=".67" stop-color="#36C995"/>
+      <stop offset="1" stop-color="#087E83"/>
+    </linearGradient>
+    <linearGradient id="light">
+      <stop stop-color="#E2FF9B" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#E2FF9B" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#E2FF9B" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="rule"><path d="M24 8H296L294 10H26Z"/></clipPath>
+  </defs>
+  <style>
+    .sweep { animation: sweep 7s ease-in-out infinite; }
+    @keyframes sweep {
+      0%, 18% { transform: translateX(-70px); opacity: 0; }
+      30% { opacity: .8; }
+      72% { opacity: .8; }
+      84%, 100% { transform: translateX(350px); opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) { .sweep { animation: none; opacity: 0; } }
+  </style>
+  <path fill="url(#ion)" d="M24 8H296L294 10H26Z"/>
+  <path fill="#A0ED43" d="M6 9l4-4 4 4-4 4Z M17 8h3v2h-3Z"/>
+  <path fill="#36C995" d="M306 9l4-4 4 4-4 4Z M300 8h3v2h-3Z"/>
+  <g clip-path="url(#rule)"><rect class="sweep" x="0" y="7" width="65" height="4" fill="url(#light)" opacity="0"/></g>
+</svg>
