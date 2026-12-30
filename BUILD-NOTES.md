@@ -1,0 +1,9 @@
+# Firefox / Luna README
+
+Theme-aware self-contained SVGs; no JavaScript or remote dependencies. Original four decorative button PNGs retained unchanged, rendered at 88×31. Original Fuchsia vector wordmarks embedded. Two 12-second SMIL path morphs use identical first and last frames.
+
+Limitations: original Firefox archive and historical logo download failed. Titlebar icon omitted rather than counterfeit; toolbar icons are original approximations. Historical logo reference: https://commons.wikimedia.org/wiki/File:Mozilla_Firefox_logo_2004.svg . The SVG is a single image, so the original Phoxy Web destination is provided as a separate clickable theme-aware SVG button. GitHub live rendering and animation not verified. Static previews rendered locally using CairoSVG. The original attribution file is retained for provenance, including removed artwork. No repository changes or publication.
+
+Revision: Night window uses the supplied Ivory (light lettering) wordmark; Ivory window uses the supplied Night (dark lettering) wordmark. Original artwork files are unchanged. Greeting restored to original live SVG text, including the unchanged kaomoji. Glyph rendering depends on available viewer fonts. Window minimize/maximize marks are vector paths, with portable SVG opacity for their backgrounds. Previews rendered with Inkscape.
+
+Tinted secondary revision: removed the old Phoxy Web retro button and centered the four remaining 88×31 assets; all four retain their original bytes. Added a 146×32 Phoxy Web link and a 122×32 Support link, using the approved tinted palette, globe/heart icons, text labels and external-link icons. The enclosing HTML anchors point to the existing website and its documented /support route. Live support route not verified. The combined PNG previews show the full composition, not a live GitHub screenshot.
